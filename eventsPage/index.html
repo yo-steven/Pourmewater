@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMW Fest Events - Get Your Tickets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://js.stripe.com/v3/"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/crossFile.css">
+</head>
+<body>
+
+    <!-- Google Translate Widget -->
+    <div id="google_translate_element" style="position: fixed; top: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.8); color: #fff; padding: 10px; border-radius: 10px; border: 2px solid #ff6b35;"></div>
+
+    <!-- Survey Banner -->
+    <div class="survey-banner">
+        <div class="survey-banner-content">
+            <span class="survey-banner-text">🔥 See where we're heading - Help shape our future experiences</span>
+            <a href="/survey" class="survey-banner-btn">Take Survey</a>
+        </div>
+        <button class="survey-banner-close" onclick="closeSurveyBanner()">&times;</button>
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <section class="events-hero-container">
+        <div class="events-hero-background"></div>
+        <div class="events-hero-water-effect"></div>
+        <div class="events-hero-content">
+            <div class="events-hero-badge">Ages 18+</div>
+            <h1 class="events-hero-title">Canada's Only Cold-Cancelling Indoor Beach Music & Arts Fest @WEM Waterpark</h1>
+            <p class="events-hero-subtitle">Summer in Winter experience with Afro Beats, RnB & Hip Hop Edits, Dancehall, Soca, UK Drill, complimentary 360 BOOTH, body painting...</p>
+
+            <div class="events-hero-quick-info">
+                <div class="events-quick-info-item">
+                    <i class="fas fa-calendar-alt events-quick-info-icon"></i>
+                    <span class="events-quick-info-label">Date</span>
+                    <span class="events-quick-info-value">October 11th, 2025</span>
+                </div>
+                <div class="events-quick-info-item">
+                    <i class="fas fa-clock events-quick-info-icon"></i>
+                    <span class="events-quick-info-label">Time</span>
+                    <span class="events-quick-info-value">8PM - 2AM<br><small>Doors 7:30PM</small></span>
+                </div>
+                <div class="events-quick-info-item">
+                    <i class="fas fa-map-marker-alt events-quick-info-icon"></i>
+                    <span class="events-quick-info-label">Location</span>
+                    <span class="events-quick-info-value">World Waterpark<br><small>Edmonton, AB</small></span>
+                </div>
+                <div class="events-quick-info-item">
+                    <i class="fas fa-users events-quick-info-icon"></i>
+                    <span class="events-quick-info-label">Expecting</span>
+                    <span class="events-quick-info-value">1500+ People</span>
+                </div>
+            </div>
+
+            <div class="events-hero-cta">
+                <button class="calendar-btn" onclick="addToCalendar()">
+                    <i class="fas fa-calendar-plus"></i>
+                    Add to Calendar
+                </button>
+                <a href="#tickets" class="tickets-btn">
+                    <i class="fas fa-ticket-alt"></i>
+                    Get Tickets
+                </a>
+                <a href="/faq" class="faq-btn">
+                    <i class="fas fa-question-circle"></i>
+                    View FAQ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENT DETAILS SECTION -->
+    <section class="event-details-container">
+        <div class="section-header">
+            <h2 class="section-title">Event Details</h2>
+            <p class="section-subtitle">Everything you need to know about PMW Fest 2.0</p>
+        </div>
+
+        <div class="event-details-grid">
+            <div class="event-info-card">
+                <h3 class="event-info-title">
+                    <i class="fas fa-info-circle"></i>
+                    About This Event
+                </h3>
+                <div class="event-info-content">
+                    <p>Event lasts <strong>6 hours</strong> • Ages <strong>18+</strong> • <strong>Free venue parking</strong></p>
+                    <br>
+                    <p>Summer in Winter experience with Afro Beats, RnB & Hip Hop Edits, Dancehall, Soca, UK Drill, complimentary 360 BOOTH, body painting...</p>
+                </div>
+            </div>
+
+            <div class="event-info-card">
+                <h3 class="event-info-title">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Location Details
+                </h3>
+                <div class="event-info-content">
+                    <p><strong>World Waterpark</strong><br>
+                    8882 170 Street Northwest<br>
+                    Edmonton, AB T5T 4M2</p>
+                    <br>
+                    <a href="https://maps.google.com/?q=World+Waterpark+Edmonton" target="_blank" style="color: #ff6b35; text-decoration: none; font-weight: 600; border: 2px solid rgba(255, 255, 255, 0.5); padding: 5px 10px; border-radius: 5px;">
+                        <i class="fas fa-directions"></i> Get Directions
+                    </a>
+                </div>
+            </div>
+
+            <div class="event-info-card">
+                <h3 class="event-info-title">
+                    <i class="fas fa-star"></i>
+                    What's Included
+                </h3>
+                <ul class="event-features-list">
+                    <li><i class="fas fa-music"></i> Epic DJ Sets</li>
+                    <li><i class="fas fa-dumbbell"></i> Feel the Grooves Movement & Wellness Hour</li>
+                    <li><i class="fas fa-microphone"></i> Live Storytelling Showcase (drums, poetry, vocals)</li>
+                    <li><i class="fas fa-tshirt"></i> Fashion Show, 360° Video Booth</li>
+                    <li><i class="fas fa-paint-brush"></i> Henna or Body Paint Artwork</li>
+                    <li><i class="fas fa-gem"></i> Complimentary Pearl Necklace</li>
+                    <li><i class="fas fa-gift"></i> Giveaways, Games, and Activations</li>
+                </ul>
+            </div>
+
+            <div class="event-info-card">
+                <h3 class="event-info-title">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Important Information
+                </h3>
+                <div class="event-info-content">
+                    <p><strong>Tickets are non-refundable</strong> but can be transferred or sold to someone else!</p>
+                    <br>
+                    <p>Be cautious when purchasing tickets from third parties. La Connexional is not responsible for losses related to the purchase of invalid tickets.</p>
+                    <br>
+                    <p>Purchasers should be careful that they are not purchasing a duplicate ticket/barcode. La Connexional is not responsible for lost or damaged tickets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENT TIMELINE SECTION -->
+    <section class="timeline-container">
+        <div class="timeline-decoration"></div>
+        <div class="timeline-content">
+            <div class="timeline-header">
+                <h2 class="timeline-title">Event Schedule</h2>
+                <p class="section-subtitle">Your complete guide to the night's festivities</p>
+            </div>
+
+            <ul class="timeline-list">
+                <li class="timeline-item">
+                    <div class="timeline-content-box">
+                        <div class="timeline-time">20:00 - 23:00</div>
+                        <h3 class="timeline-event-title">Complimentary 360 Booth, Body painting Station & Activities</h3>
+                        <p class="timeline-event-desc">Get your festival experience started with complimentary activities, photo opportunities, and artistic body painting.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-content-box">
+                        <div class="timeline-time">20:00 - 21:00</div>
+                        <h3 class="timeline-event-title">Feel The Grooves Movement & Wellness Hour</h3>
+                        <p class="timeline-event-desc">Live DJ, Groove Activations & More - Get your body moving and connect with the festival energy.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-content-box">
+                        <div class="timeline-time">21:00 - 22:30</div>
+                        <h3 class="timeline-event-title">Grooves x Fashion x Storytelling</h3>
+                        <p class="timeline-event-desc">Experience the fusion of music, fashion showcase, and live storytelling performances featuring drums, poetry, and vocals.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-content-box">
+                        <div class="timeline-time">22:30 - 00:00</div>
+                        <h3 class="timeline-event-title">Energy & Enjoyment</h3>
+                        <p class="timeline-event-desc">Afro, Dancehall, Reggaeton, R&B, Soca, House, Bouyon & more - The main party begins with high-energy music and dancing.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-content-box">
+                        <div class="timeline-time">00:00 - 02:00</div>
+                        <h3 class="timeline-event-title">The Headliner and Last Waves</h3>
+                        <p class="timeline-event-desc">Dance & Groove 'til the water runs dry - The grand finale featuring headliner performances and closing festivities.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- IMAGE GALLERY SECTION -->
+    <section class="gallery-container">
+        <div class="section-header">
+            <h2 class="section-title">Festival Gallery</h2>
+            <p class="section-subtitle">Memories from PMW Fest 1.0 and what to expect</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openModal('img/1.png', 'Event Thumbnail & Sponsors')">
+                <img src="img/1.png" alt="Event Thumbnail & Sponsors" class="gallery-image">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    <span>Event Thumbnail & Sponsors</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" onclick="openModal('img/2.png', 'WEM Waterpark Venue')">
+                <img src="img/2.png" alt="WEM Waterpark Venue" class="gallery-image">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    <span>WEM Waterpark Venue</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" onclick="openModal('img/3.png', 'Incredible DJs')">
+                <img src="img/3.png" alt="Incredible DJs" class="gallery-image">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    <span>Incredible DJs</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" onclick="openModal('img/4.png', 'Live Performances')">
+                <img src="img/4.png" alt="Live Performances" class="gallery-image">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    <span>Live Performances</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" onclick="openModal('img/5.png', 'Festival Atmosphere')">
+                <img src="img/5.png" alt="Festival Atmosphere" class="gallery-image">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                    <span>Festival Atmosphere</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image Modal -->
+        <div id="imageModal" class="image-modal">
+            <div class="modal-content">
+                <span class="modal-close" onclick="closeModal()">&times;</span>
+                <img id="modalImage" class="modal-image">
+                <div class="modal-caption" id="modalCaption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO RECAP SECTION -->
+    <section class="video-container">
+        <div class="video-content">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">PMW Fest 1.0 Recap</h2>
+                <p class="section-subtitle">Relive the magic from our inaugural festival</p>
+            </div>
+
+            <div class="video-wrapper">
+                <iframe 
+                    class="video-iframe"
+                    src="https://www.youtube.com/embed/V2vq8jnrxZk?si=PihiU2ocrmcO9HAk" 
+                    title="Pour Me Water (PMW) Festival: Canada's Largest Afro x Caribbean Indoor Beach Music & Arts Festival"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- TICKETS SECTION -->
+    <section class="tickets-section" id="tickets">
+        <div class="section-header">
+            <h2 class="section-title">Get Your Tickets</h2>
+            <p class="section-subtitle">Choose your festival experience package</p>
+        </div>
+
+        <div class="tickets-grid">
+            <!-- Early Bird Ticket -->
+            <div class="ticket-card">
+                <div class="ticket-badge">Early Bird</div>
+
+                <div class="ticket-header">
+                    <h3 class="ticket-name">Early Bird Admission</h3>
+                    <div class="ticket-price">CAD $89.99</div>
+                    <p class="ticket-period">Starts July 17th & ends Sept 21st (*while quantities last)</p>
+                </div>
+
+                <div class="ticket-features">
+                    <h4>Includes Everything:</h4>
+                    <ul class="features-list">
+                        <li><i class="fas fa-music"></i> Epic DJ Sets</li>
+                        <li><i class="fas fa-dumbbell"></i> Feel the Grooves Movement & Wellness Hour</li>
+                        <li><i class="fas fa-microphone"></i> Live Storytelling Showcase (drums, poetry, vocals)</li>
+                        <li><i class="fas fa-tshirt"></i> Fashion Show, 360° Video Booth</li>
+                        <li><i class="fas fa-paint-brush"></i> Henna or Body Paint Artwork</li>
+                        <li><i class="fas fa-gem"></i> Complimentary Pearl Necklace</li>
+                        <li><i class="fas fa-gift"></i> Giveaways, Games, and Activations</li>
+                    </ul>
+                </div>
+
+                <form class="checkout-form" data-ticket-type="early-bird" data-price="89.99">
+                    <div class="form-group">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-input" name="firstName" required placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-input" name="lastName" required placeholder="Enter your last name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Quantity</label>
+                        <div class="quantity-controls">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10" name="quantity">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Promo Code (Optional)</label>
+                        <input type="text" class="form-input promo-input" name="promoCode" placeholder="Enter promo code">
+                        <button type="button" class="apply-promo-btn" onclick="applyPromoCode(this)">Apply</button>
+                        <div class="promo-message"></div>
+                    </div>
+                    <div class="total-display">
+                        <div class="original-price" style="display: none;">
+                            <span>Original: <span class="original-amount">CAD $89.99</span></span>
+                        </div>
+                        <div class="discount-info" style="display: none;">
+                            <span>Discount: <span class="discount-amount">-CAD $9.00</span></span>
+                        </div>
+                        <div class="total-amount">CAD $89.99</div>
+                    </div>
+                    <button type="submit" class="purchase-btn">
+                        <i class="fas fa-credit-card"></i>
+                        Secure Checkout
+                    </button>
+                </form>
+            </div>
+
+            <!-- General Admission Ticket -->
+            <div class="ticket-card">
+
+                <div class="ticket-header">
+                    <h3 class="ticket-name">General Admission</h3>
+                    <div class="ticket-price">CAD $111.99</div>
+                    <p class="ticket-period">Starts Sept 16th & Ends Oct 9th</p>
+                </div>
+
+                <div class="ticket-features">
+                    <h4>Includes Everything:</h4>
+                    <ul class="features-list">
+                        <li><i class="fas fa-music"></i> Epic DJ Sets</li>
+                        <li><i class="fas fa-dumbbell"></i> Feel the Grooves Movement & Wellness Hour</li>
+                        <li><i class="fas fa-microphone"></i> Live Storytelling Showcase (drums, poetry, vocals)</li>
+                        <li><i class="fas fa-tshirt"></i> Fashion Show, 360° Video Booth</li>
+                        <li><i class="fas fa-paint-brush"></i> Henna or Body Paint Artwork</li>
+                        <li><i class="fas fa-gem"></i> Complimentary Pearl Necklace</li>
+                        <li><i class="fas fa-gift"></i> Giveaways, Games, and Activations</li>
+                    </ul>
+                </div>
+
+                <form class="checkout-form" data-ticket-type="general" data-price="111.99">
+                    <div class="form-group">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-input" name="firstName" required placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-input" name="lastName" required placeholder="Enter your last name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Quantity</label>
+                        <div class="quantity-controls">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10" name="quantity">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Promo Code (Optional)</label>
+                        <input type="text" class="form-input promo-input" name="promoCode" placeholder="Enter promo code">
+                        <button type="button" class="apply-promo-btn" onclick="applyPromoCode(this)">Apply</button>
+                        <div class="promo-message"></div>
+                    </div>
+                    <div class="total-display">
+                        <div class="original-price" style="display: none;">
+                            <span>Original: <span class="original-amount">CAD $111.99</span></span>
+                        </div>
+                        <div class="discount-info" style="display: none;">
+                            <span>Discount: <span class="discount-amount">-CAD $9.00</span></span>
+                        </div>
+                        <div class="total-amount">CAD $111.99</div>
+                    </div>
+                    
+                    <button type="submit" class="purchase-btn">
+                        <i class="fas fa-credit-card"></i>
+                        Secure Checkout
+                    </button>
+                </form>
+            </div>
+
+            <!-- Late Tickets -->
+            <div class="ticket-card">
+                <div class="ticket-badge">Last Chance</div>
+
+                <div class="ticket-header">
+                    <h3 class="ticket-name">Late Tickets</h3>
+                    <div class="ticket-price">CAD $129.99</div>
+                    <p class="ticket-period">Starts Oct 9th to event start</p>
+                </div>
+
+                <div class="ticket-features">
+                    <h4>Includes Everything:</h4>
+                    <ul class="features-list">
+                        <li><i class="fas fa-music"></i> Epic DJ Sets</li>
+                        <li><i class="fas fa-dumbbell"></i> Feel the Grooves Movement & Wellness Hour</li>
+                        <li><i class="fas fa-microphone"></i> Live Storytelling Showcase (drums, poetry, vocals)</li>
+                        <li><i class="fas fa-tshirt"></i> Fashion Show, 360° Video Booth</li>
+                        <li><i class="fas fa-paint-brush"></i> Henna or Body Paint Artwork</li>
+                        <li><i class="fas fa-gem"></i> Complimentary Pearl Necklace</li>
+                        <li><i class="fas fa-gift"></i> Giveaways, Games, and Activations</li>
+                    </ul>
+                </div>
+
+                <form class="checkout-form" data-ticket-type="late" data-price="129.99">
+                    <div class="form-group">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-input" name="firstName" required placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-input" name="lastName" required placeholder="Enter your last name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Quantity</label>
+                        <div class="quantity-controls">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10" name="quantity">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Promo Code (Optional)</label>
+                        <input type="text" class="form-input promo-input" name="promoCode" placeholder="Enter promo code">
+                        <button type="button" class="apply-promo-btn" onclick="applyPromoCode(this)">Apply</button>
+                        <div class="promo-message"></div>
+                    </div>
+                    <div class="total-display">
+                        <div class="original-price" style="display: none;">
+                            <span>Original: <span class="original-amount">CAD $129.99</span></span>
+                        </div>
+                        <div class="discount-info" style="display: none;">
+                            <span>Discount: <span class="discount-amount">-CAD $9.00</span></span>
+                        </div>
+                        <div class="total-amount">CAD $129.99</div>
+                    </div>
+                    
+                    <button type="submit" class="purchase-btn">
+                        <i class="fas fa-credit-card"></i>
+                        Secure Checkout
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="pmw-fest-footer-main-container">
+        <!-- Water Wave Transition -->
+        <div class="pmw-fest-footer-wave-transition">
+            <svg class="pmw-fest-footer-wave-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+                <path d="M0,80 Q200,40 400,80 T800,80 Q1000,120 1200,80 L1200,200 L0,200 Z" fill="#1a1a1a"/>
+            </svg>
+        </div>
+
+        <div class="pmw-fest-footer-content-wrapper">
+            <!-- Main Footer Content -->
+            <div class="pmw-fest-footer-main-content">
+                <!-- Logo Section -->
+                <div class="pmw-fest-footer-logo-section">
+                    <div class="pmw-fest-footer-logo">
+                        <span class="pmw-fest-footer-logo-text">PMW FEST</span>
+                    </div>
+                    <p class="pmw-fest-footer-tagline">Canada's Premier Indoor Beach Festival</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="pmw-fest-footer-links-section">
+                    <h4 class="pmw-fest-footer-section-title">Quick Links</h4>
+                    <ul class="pmw-fest-footer-links-list">
+                        <li><a href="/" class="pmw-fest-footer-link">Home</a></li>
+                        <li><a href="/events" class="pmw-fest-footer-link">Events</a></li>
+                        <li><a href="/faq" class="pmw-fest-footer-link">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="pmw-fest-footer-contact-section">
+                    <h4 class="pmw-fest-footer-section-title">Contact</h4>
+                    <div class="pmw-fest-footer-contact-info">
+                        <div class="pmw-fest-footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>pmwfest@gmail.com</span>
+                        </div>
+                        <div class="pmw-fest-footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Edmonton, Alberta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="pmw-fest-footer-social-section">
+                    <h4 class="pmw-fest-footer-section-title">Follow Us</h4>
+                    <div class="pmw-fest-footer-social-links">
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-instagram-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-facebook-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-youtube-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pmw-fest-footer-bottom-bar">
+                <div class="pmw-fest-footer-bottom-content">
+                    <p class="pmw-fest-footer-copyright">© 2025 Pour Me Water Fest. All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+    <script src="script.js"></script>
+    <script src="/crossFile.js"></script>
+
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,fr',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</html>

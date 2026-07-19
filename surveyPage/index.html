@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Connexional Groove Check-In - PMW Fest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/crossFile.css">
+</head>
+<body>
+    <!-- Survey Container -->
+    <section class="survey-main-container">
+        <div class="survey-background-effect"></div>
+
+        <div class="survey-content-wrapper">
+            <!-- Header -->
+            <div class="survey-header">
+                <h1 class="survey-title">🔥 La Connexional Groove Check-In</h1>
+                <p class="survey-subtitle">Help shape the future of dance & groove experiences in your city</p>
+                <p class="survey-description">We're building movement-focused, music-driven, joy-filled experiences rooted in Afro-Caribbean, Latin, and diasporic rhythms — and we want your unfiltered input. This form is anonymous, so speak freely.</p>
+            </div>
+
+            <!-- Survey Form -->
+            <form id="survey-form" class="survey-form">
+                <!-- Question 1 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">🌀 1.</span>
+                        What type of music or sound would make you move without hesitation?
+                    </label>
+                    <textarea name="musicType" class="survey-textarea" placeholder="Amapiano? Afrohouse? Dembow? Funk? Let us know what your soul grooves to." required></textarea>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">⏰ 2.</span>
+                        When do you prefer to attend groove experiences?
+                    </label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="timePreference" value="12 PM – 4 PM (Day Party Vibes)" required>
+                            <span class="radio-custom"></span>
+                            12 PM – 4 PM (Day Party Vibes)
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="timePreference" value="4 PM – 7 PM (Golden Hour Flow)" required>
+                            <span class="radio-custom"></span>
+                            4 PM – 7 PM (Golden Hour Flow)
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="timePreference" value="7 PM – 10 PM (Evening Grooves)" required>
+                            <span class="radio-custom"></span>
+                            7 PM – 10 PM (Evening Grooves)
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="timePreference" value="10 PM – 2 AM (Late Night Energy)" required>
+                            <span class="radio-custom"></span>
+                            10 PM – 2 AM (Late Night Energy)
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">💃🏾 3.</span>
+                        Why does dance or movement matter to you?
+                    </label>
+                    <textarea name="danceImportance" class="survey-textarea" placeholder="Whether it's release, connection, healing, or just pure fun — what does it bring to your life?" required></textarea>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">💸 4.</span>
+                        What price range feels fair for a La Connexional dance/groove experience?
+                    </label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="priceRange" value="$20-35" required>
+                            <span class="radio-custom"></span>
+                            $20-35
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="priceRange" value="$35-50" required>
+                            <span class="radio-custom"></span>
+                            $35-50
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="priceRange" value="$50-70" required>
+                            <span class="radio-custom"></span>
+                            $50-70
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="priceRange" value="$70+" required>
+                            <span class="radio-custom"></span>
+                            $70+
+                        </label>
+                        <label class="radio-option radio-other">
+                            <input type="radio" name="priceRange" value="other" required>
+                            <span class="radio-custom"></span>
+                            Other: <input type="text" class="other-input" placeholder="Enter amount">
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">🌍 5.</span>
+                        If you could attend the dream La Connexional groove experience, what would it include?
+                    </label>
+                    <textarea name="dreamExperience" class="survey-textarea" placeholder="Think of vibes, setting, energy, anything goes." required></textarea>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="question-group">
+                    <label class="question-label">
+                        <span class="question-number">🎧 6.</span>
+                        Would you rather groove…
+                    </label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="venuePreference" value="Indoors (club, studio, or indoor venue)" required>
+                            <span class="radio-custom"></span>
+                            Indoors (club, studio, or indoor venue)
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="venuePreference" value="Outdoors (park, rooftop, beach, etc.)" required>
+                            <span class="radio-custom"></span>
+                            Outdoors (park, rooftop, beach, etc.)
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="venuePreference" value="Doesn't matter — as long as the energy is right" required>
+                            <span class="radio-custom"></span>
+                            Doesn't matter — as long as the energy is right
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="submit-section">
+                    <p class="giveaway-info">🎁 <strong>Optional:</strong> Wanna win FREE access to every La Connexional event this summer (including invite-only)?</p>
+                    <p class="giveaway-note">After submitting, you'll get a link to enter the giveaway by providing your name + email separately. This information will not be attached or corresponded to the responses above.</p>
+
+                    <button type="submit" class="survey-submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Submit Survey
+                    </button>
+                </div>
+            </form>
+
+            <!-- Thank You Section (Hidden Initially) -->
+            <div id="thank-you-section" class="thank-you-section hidden">
+                <div class="thank-you-content">
+                    <div class="thank-you-animation">
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-music"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h2 class="thank-you-title">💌 Thank You for Your Voice!</h2>
+                    <p class="thank-you-message">Your input will help us create even more incredible experiences that move your soul.</p>
+
+                    <div class="giveaway-section">
+                        <h3 class="giveaway-title">Now, for a chance to win FREE access to all our summer events — including secret ones — leave your email and name here:</h3>
+                        <i>This information will not be attached or corresponded to the responses above.
+</i>
+
+                        <form id="giveaway-form" class="giveaway-form">
+                            <div class="giveaway-inputs">
+                                <div class="input-group">
+                                    <input type="text" name="name" class="giveaway-input" placeholder="Your Name" required>
+                                </div>
+                                <div class="input-group">
+                                    <input type="email" name="email" class="giveaway-input" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="giveaway-submit-btn">
+                                <i class="fas fa-gift"></i>
+                                Enter Giveaway
+                            </button>
+                        </form>
+
+                        <div class="skip-section">
+                            <a href="/" class="skip-giveaway">Skip giveaway, take me home</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Thank You (Hidden Initially) -->
+            <div id="final-thank-you" class="final-thank-you hidden">
+                <div class="final-thank-you-content">
+                    <div class="success-animation">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2 class="final-title">🎉 You're All Set!</h2>
+                    <p class="final-message">Thanks for entering the giveaway! We'll announce the winner soon. Keep an eye on your inbox for updates about our upcoming events.</p>
+                    <a href="/" class="home-btn">
+                        <i class="fas fa-home"></i>
+                        Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="/crossFile.js"></script>
+</body>
+</html>

@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMW Fest 2.0 - Canada's Cold-Cancelling Indoor Beach Festival</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/crossFile.css">
+</head>
+<body>
+    <!-- Google Translate Widget -->
+    <div id="google_translate_element" style="position: fixed; top: 20px; right: 20px; z-index: 9999; background: rgba(0,0,0,0.8); color: #fff; padding: 10px; border-radius: 10px; border: 2px solid #ff6b35;"></div>
+
+
+    <!-- Survey Banner -->
+    <div class="survey-banner">
+        <div class="survey-banner-content">
+            <span class="survey-banner-text">🔥 See where we're heading - Help shape our future experiences</span>
+            <a href="/survey" class="survey-banner-btn">Take Survey</a>
+        </div>
+        <button class="survey-banner-close" onclick="closeSurveyBanner()">&times;</button>
+    </div>
+
+
+    
+    <section class="pmw-fest-hero-main-container">
+        <video class="pmw-fest-hero-background-video" autoplay muted loop playsinline>
+            <source src="hero-vid.mp4" type="video/mp4">
+        </video>
+        <!-- Flowing Water Background -->
+        <div class="pmw-fest-hero-water-flow-layer">
+            <svg class="pmw-fest-hero-water-wave-one" viewBox="0 0 1200 300" preserveAspectRatio="none">
+                <path d="M0,100 Q300,150 600,100 T1200,100 L1200,300 L0,300 Z" fill="rgba(0, 102, 204, 0.2)"/>
+            </svg>
+            <svg class="pmw-fest-hero-water-wave-two" viewBox="0 0 1200 300" preserveAspectRatio="none">
+                <path d="M0,120 Q400,80 800,120 T1200,120 L1200,300 L0,300 Z" fill="rgba(77, 166, 255, 0.15)"/>
+            </svg>
+        </div>
+
+        <!-- Water Spewing Effects -->
+        <div class="pmw-fest-hero-water-spew-container">
+            <div class="pmw-fest-hero-water-spew-left"></div>
+            <div class="pmw-fest-hero-water-spew-right"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="pmw-fest-hero-content-wrapper">
+            <div class="pmw-fest-hero-left-column">
+                <img src="hero-logo.png" alt="Company Logo" class="pmw-fest-hero-logo-image">
+            </div>
+
+            <div class="pmw-fest-hero-right-column">
+                <!-- Festival Title -->
+                <h1 class="pmw-fest-hero-festival-title">PMW FEST 2.0</h1>
+                <p class="pmw-fest-hero-festival-subtitle">Summer in the Middle of Winter. Only at Pour Me Water [PMW].</p>
+                <p class="pmw-fest-hero-festival-description">PMW Fest is Canada’s Only Cold-Cancelling Indoor Beach Music & Arts Festival</p>
+            
+
+                
+            </div>
+
+        </div>
+
+        <!-- Prominent Countdown Timer -->
+        <div class="pmw-fest-hero-countdown-section">
+            <div class="pmw-fest-hero-countdown-container">
+                <h2 class="pmw-fest-hero-countdown-title">Event Starts In</h2>
+                <div class="pmw-fest-hero-countdown-display">
+                    <div class="pmw-fest-hero-countdown-unit">
+                        <span class="pmw-fest-hero-countdown-number" id="pmw-countdown-days">00</span>
+                        <span class="pmw-fest-hero-countdown-label">Days</span>
+                    </div>
+                    <div class="pmw-fest-hero-countdown-separator">:</div>
+                    <div class="pmw-fest-hero-countdown-unit">
+                        <span class="pmw-fest-hero-countdown-number" id="pmw-countdown-hours">00</span>
+                        <span class="pmw-fest-hero-countdown-label">Hours</span>
+                    </div>
+                    <div class="pmw-fest-hero-countdown-separator">:</div>
+                    <div class="pmw-fest-hero-countdown-unit">
+                        <span class="pmw-fest-hero-countdown-number" id="pmw-countdown-minutes">00</span>
+                        <span class="pmw-fest-hero-countdown-label">Minutes</span>
+                    </div>
+                    <div class="pmw-fest-hero-countdown-separator">:</div>
+                    <div class="pmw-fest-hero-countdown-unit">
+                        <span class="pmw-fest-hero-countdown-number" id="pmw-countdown-seconds">00</span>
+                        <span class="pmw-fest-hero-countdown-label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Attendance Highlight -->
+        <div class="pmw-fest-hero-attendance-section">
+            <div class="pmw-fest-hero-attendance-highlight">
+                <i class="fas fa-users"></i>
+                <span>Expecting 1500+ People!</span>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="pmw-fest-hero-action-section">
+            <div class="pmw-fest-hero-action-buttons">
+                <a href="/events" class="pmw-fest-hero-tickets-button">
+                    <i class="fas fa-ticket-alt"></i>
+                    <span>Get Tickets</span>
+                </a>
+                <a href="/faq" class="pmw-fest-hero-faq-button">
+                    <i class="fas fa-question-circle"></i>
+                    <span>FAQ</span>
+                </a>
+                <button class="pmw-fest-hero-scroll-button" onclick="pmwFestScrollDown()">
+                    <i class="fas fa-chevron-down"></i>
+                    <span>Scroll Down</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="pmw-fest-about-main-container">
+        <!-- Wave Separator -->
+        <div class="pmw-fest-about-wave-separator">
+            <svg class="pmw-fest-about-wave-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+                <path d="M0,100 Q200,50 400,100 T800,100 Q1000,150 1200,100 L1200,200 L0,200 Z" fill="#ff6b35"/>
+                <path d="M0,120 Q300,70 600,120 T1200,120 L1200,200 L0,200 Z" fill="#ffa500"/>
+            </svg>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="pmw-fest-about-caribbean-elements">
+            <div class="pmw-fest-about-palm-tree-element pmw-fest-about-palm-left">
+                <svg viewBox="0 0 100 150" >
+                    <path d="M50,140 Q45,100 40,60 Q42,40 45,25 Q48,15 50,10 Q52,15 55,25 Q58,40 60,60 Q55,100 50,140" fill="#8b4513"/>
+                    <path d="M50,10 Q30,20 15,40 Q10,50 12,60 Q25,55 40,45 Q48,35 50,25" fill="#228b22"/>
+                    <path d="M50,10 Q70,20 85,40 Q90,50 88,60 Q75,55 60,45 Q52,35 50,25" fill="#228b22"/>
+                    <path d="M50,25 Q25,40 10,65 Q5,75 7,85 Q20,80 40,70 Q48,55 50,45" fill="#32cd32"/>
+                    <path d="M50,25 Q75,40 90,65 Q95,75 93,85 Q80,80 60,70 Q52,55 50,45" fill="#32cd32"/>
+                </svg>
+            </div>
+            <div class="pmw-fest-about-palm-tree-element pmw-fest-about-palm-right">
+                <svg viewBox="0 0 100 150">
+                    <path d="M50,140 Q45,100 40,60 Q42,40 45,25 Q48,15 50,10 Q52,15 55,25 Q58,40 60,60 Q55,100 50,140" fill="#8b4513"/>
+                    <path d="M50,10 Q30,20 15,40 Q10,50 12,60 Q25,55 40,45 Q48,35 50,25" fill="#228b22"/>
+                    <path d="M50,10 Q70,20 85,40 Q90,50 88,60 Q75,55 60,45 Q52,35 50,25" fill="#228b22"/>
+                    <path d="M50,25 Q25,40 10,65 Q5,75 7,85 Q20,80 40,70 Q48,55 50,45" fill="#32cd32"/>
+                    <path d="M50,25 Q75,40 90,65 Q95,75 93,85 Q80,80 60,70 Q52,55 50,45" fill="#32cd32"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="pmw-fest-about-content-wrapper">
+            <!-- La Connexional Story Section -->
+            <div class="pmw-fest-about-story-section">
+                <div class="pmw-fest-about-story-header">
+                    <h2 class="pmw-fest-about-section-title">Our Journey</h2>
+                    <div class="pmw-fest-about-title-wave-underline">
+                        <svg viewBox="0 0 300 20">
+                            <path d="M0,10 Q75,5 150,10 T300,10" stroke="#ffa500" stroke-width="4" fill="none"/>
+                            <path d="M0,15 Q75,20 150,15 T300,15" stroke="#ff6b35" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="pmw-fest-about-story-content-grid">
+                    <div class="pmw-fest-about-story-text-column">
+                        <div class="pmw-fest-about-story-paragraph">
+                            <p>Inspired by a deep-rooted love, and connections to 'Tropical' Arts, Culture, and Hospitality, <strong>La Connexional</strong> has been at the forefront of delivering the most soul-fulfilling experiences and grooves in Alberta and Western Canada since <span class="pmw-fest-about-highlight-year">2017</span>.</p>
+                        </div>
+
+                        <div class="pmw-fest-about-story-paragraph">
+                            <p>Our portfolio ranges from large-scale events such as the <strong>Pour Me Water Festival at the West Edmonton Mall World Waterpark</strong>, to uniquely crafted 300 people+ open-air experiences like <strong>Sunset Grooves</strong> supported by brands such as <strong>Remy Martin</strong>.</p>
+                        </div>
+
+                        <div class="pmw-fest-about-story-paragraph">
+                            <p>With each experience, <strong>We Welcome EVERYONE</strong> to embark on a captivating musical journey and savor the enchanting atmosphere we create. It's not just about the music, art and sips; it's about the unforgettable experience. Come for the melodies, stay for the memories!</p>
+                        </div>
+                    </div>
+
+                    <div class="pmw-fest-about-story-visual-column">
+                        <div class="pmw-fest-about-experience-showcase">
+                            <div class="pmw-fest-about-experience-item pmw-fest-about-experience-large-scale">
+                                <div class="pmw-fest-about-experience-icon">
+                                    <i class="fas fa-water"></i>
+                                </div>
+                                <div class="pmw-fest-about-experience-text">
+                                    <h4>Pour Me Water Festival</h4>
+                                    <p>WEM Waterpark</p>
+                                </div>
+                            </div>
+
+                            <div class="pmw-fest-about-experience-item pmw-fest-about-experience-open-air">
+                                <div class="pmw-fest-about-experience-icon">
+                                    <i class="fas fa-sun"></i>
+                                </div>
+                                <div class="pmw-fest-about-experience-text">
+                                    <h4>Sunset Grooves</h4>
+                                    <p>300+ Open-Air Experience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Reviews Showcase -->
+            <div class="pmw-fest-about-reviews-section">
+                <div class="pmw-fest-about-reviews-header">
+                    <h3 class="pmw-fest-about-reviews-title">100+ Five-Star Google Reviews</h3>
+                    <div class="pmw-fest-about-star-rating-display">
+                        <i class="fas fa-star pmw-fest-about-star-icon"></i>
+                        <i class="fas fa-star pmw-fest-about-star-icon"></i>
+                        <i class="fas fa-star pmw-fest-about-star-icon"></i>
+                        <i class="fas fa-star pmw-fest-about-star-icon"></i>
+                        <i class="fas fa-star pmw-fest-about-star-icon"></i>
+                        <span class="pmw-fest-about-rating-text">5.0</span>
+                    </div>
+                </div>
+
+                <div class="pmw-fest-about-reviews-content-grid">
+                    <div class="pmw-fest-about-reviews-image-column">
+                        <div class="pmw-fest-about-reviews-image-container">
+                            <img src="img/review.jpg" alt="PMW Fest Experience" class="pmw-fest-about-reviews-image">
+                            <div class="pmw-fest-about-image-overlay-effect"></div>
+                            <div class="pmw-fest-about-image-floating-elements">
+                                <div class="pmw-fest-about-floating-star"></div>
+                                <div class="pmw-fest-about-floating-star"></div>
+                                <div class="pmw-fest-about-floating-star"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pmw-fest-about-reviews-carousel-column">
+                        <div class="pmw-fest-about-reviews-carousel">
+                            <div class="pmw-fest-about-reviews-carousel">
+                                <div class="pmw-fest-about-review-card pmw-fest-about-review-active">
+                                    <div class="pmw-fest-about-review-content">
+                                        <p>"Don't miss la Connexional events they a mind blowing exciting and well plan , a time in life to create fun memories.  One of the best entertainment groups in Alberta Edmonton 🔥🔥🔥🔥🔥10/10👌"</p>
+                                    </div>
+                                    <div class="pmw-fest-about-review-author">
+                                        <div class="pmw-fest-about-author-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="pmw-fest-about-author-info">
+                                            <span class="pmw-fest-about-author-name">Farai Magunje</span>
+                                            <div class="pmw-fest-about-author-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pmw-fest-about-review-card">
+                                    <div class="pmw-fest-about-review-content">
+                                        <p>"La Connexional is a world-class events and experiences company. I went to three events while I was in Edmonton and they were always fun and professionally organized."</p>
+                                    </div>
+                                    <div class="pmw-fest-about-review-author">
+                                        <div class="pmw-fest-about-author-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="pmw-fest-about-author-info">
+                                            <span class="pmw-fest-about-author-name">Ankur Pandit</span>
+                                            <div class="pmw-fest-about-author-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pmw-fest-about-review-card">
+                                    <div class="pmw-fest-about-review-content">
+                                        <p>"I'm so happy I was able to attend their event while I was in town! The music was phenomenal, but what made this experience a 10/10 was the people! Everyone was so kind, welcoming, and honestly just a vibe!"</p>
+                                    </div>
+                                    <div class="pmw-fest-about-review-author">
+                                        <div class="pmw-fest-about-author-avatar">
+                                            <i class="fas fa-user"></i>
+                                        </div>
+                                        <div class="pmw-fest-about-author-info">
+                                            <span class="pmw-fest-about-author-name">Femi A</span>
+                                            <div class="pmw-fest-about-author-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps/place/La+Connexional/@53.5266805,-113.4927372,10z/data=!4m6!3m5!1s0x53a03d493149f1ab:0x5412aa23f48b2f41!8m2!3d53.5266805!4d-113.4927372!16s%2Fg%2F11lp__x3zt?entry=ttu&g_ep=EgoyMDI1MDcxNi4wIKXMDSoASAFQAw%3D%3D" 
+                           target="_blank" 
+                           class="pmw-fest-about-view-all-reviews-button">
+                            <i class="fab fa-google"></i>
+                            <span>View All Reviews</span>
+                            <div class="pmw-fest-about-button-wave-effect"></div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- We Welcome Everyone Statement -->
+            <div class="pmw-fest-about-welcome-statement-section">
+                <div class="pmw-fest-about-welcome-background-pattern">
+                    <svg viewBox="0 0 100 100">
+                        <pattern id="pmw-fest-about-welcome-pattern" patternUnits="userSpaceOnUse" width="50" height="50">
+                            <circle cx="25" cy="25" r="3" fill="rgba(255, 165, 0, 0.1)"/>
+                            <path d="M10,10 Q25,5 40,10 Q35,25 40,40 Q25,35 10,40 Q15,25 10,10" fill="rgba(255, 107, 53, 0.05)"/>
+                        </pattern>
+                        <rect width="100%" height="100%" fill="url(#pmw-fest-about-welcome-pattern)"/>
+                    </svg>
+                </div>
+
+                <div class="pmw-fest-about-welcome-content">
+                    <h2 class="pmw-fest-about-welcome-title">We Welcome EVERYONE</h2>
+                    <div class="pmw-fest-about-welcome-subtitle">
+                        <p>Come for the melodies, stay for the memories!</p>
+                    </div>
+
+                    <div class="pmw-fest-about-welcome-features-grid">
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <span>Soul-Fulfilling Global Sounds</span>
+                        </div>
+
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <span>Captivating Arts</span>
+                        </div>
+
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fas fa-cocktail"></i>
+                            </div>
+                            <span>Enchanting Atmosphere</span>
+                        </div>
+
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fa-solid fa-circle-notch"></i>
+                            </div>
+                            <span>Necklace Memento</span>
+                        </div>
+
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <span>Unforgettable Experience</span>
+                        </div>
+
+                        <div class="pmw-fest-about-welcome-feature">
+                            <div class="pmw-fest-about-feature-icon">
+                                <i class="fa-solid fa-arrows-spin"></i>
+                            </div>
+                            <span>Complimentary 365° Booth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Attendance Expectation -->
+            <div class="pmw-fest-about-attendance-section">
+                <div class="pmw-fest-about-attendance-counter">
+                    <div class="pmw-fest-about-counter-visual">
+                        <div class="pmw-fest-about-people-icons">
+                            <i class="fas fa-user pmw-fest-about-person-icon"></i>
+                            <i class="fas fa-user pmw-fest-about-person-icon"></i>
+                            <i class="fas fa-user pmw-fest-about-person-icon"></i>
+                            <i class="fas fa-user pmw-fest-about-person-icon"></i>
+                            <i class="fas fa-user pmw-fest-about-person-icon"></i>
+                        </div>
+                        <div class="pmw-fest-about-counter-number">
+                            <span class="pmw-fest-about-attendance-number">1500+</span>
+                            <span class="pmw-fest-about-attendance-label">Expected Attendees</span>
+                        </div>
+                    </div>
+                    <p class="pmw-fest-about-attendance-description">Join the largest indoor beach festival community in Canada!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TICKETS SECTION -->
+    <section class="pmw-fest-tickets-main-container" id="tickets">
+        <!-- Water Wave Transition -->
+        <div class="pmw-fest-tickets-wave-transition">
+            <svg class="pmw-fest-tickets-wave-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+                <path d="M0,80 Q300,120 600,80 T1200,80 L1200,200 L0,200 Z" fill="#333333"/>
+                <path d="M0,100 Q400,60 800,100 T1200,100 L1200,200 L0,200 Z" fill="#1a1a1a"/>
+            </svg>
+        </div>
+
+        <div class="pmw-fest-tickets-content-wrapper">
+            <!-- Section Header -->
+            <div class="pmw-fest-tickets-header-section">
+                <h2 class="pmw-fest-tickets-section-title">Get Your Tickets</h2>
+                <p class="pmw-fest-tickets-section-subtitle">Secure your spot at Canada's most exclusive indoor beach festival</p>
+                <div class="pmw-fest-tickets-title-decoration">
+                    <svg viewBox="0 0 400 30">
+                        <path d="M0,15 Q100,5 200,15 T400,15" stroke="#ff6b35" stroke-width="3" fill="none"/>
+                        <path d="M0,20 Q100,25 200,20 T400,20" stroke="#ffa500" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Tickets Grid -->
+            <div class="pmw-fest-tickets-grid">
+                <!-- Early Bird Ticket -->
+                <div class="pmw-fest-ticket-card pmw-fest-early-bird-card">
+                    <div class="pmw-fest-ticket-badge">
+                        <span class="pmw-fest-ticket-badge-text">Early Bird</span>
+                        <div class="pmw-fest-ticket-badge-accent"></div>
+                    </div>
+
+                    <div class="pmw-fest-ticket-header">
+                        <div class="pmw-fest-ticket-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="pmw-fest-ticket-name">Early Bird Admission</h3>
+                    </div>
+
+                    <div class="pmw-fest-ticket-price-section">
+                        <span class="pmw-fest-ticket-currency">CAD</span>
+                        <span class="pmw-fest-ticket-price">89.99</span>
+                    </div>
+
+                    <div class="pmw-fest-ticket-period">
+                        <p>Starts July 17th & ends Sept 21st</p>
+                        <p class="pmw-fest-ticket-availability">(*while quantities last)</p>
+                    </div>
+
+                    <div class="pmw-fest-ticket-features">
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-music"></i>
+                            <span>Epic World-Class Live DJ sets</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-video"></i>
+                            <span>*Complimentary 360 Video Booth</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gem"></i>
+                            <span>*Complimentary Pearl Necklace</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-paintbrush"></i>
+                            <span>*Complimentary Water-resistant Body Art Work</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gift"></i>
+                            <span>*Live Giveaways, Groove Activations & more!</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Live Fashion Show</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>*Feel The Grooves Movement & Mind Health Hour <br><i style='font-size: 15px; color: #ccc !important; opacity: 0.8;'>[8 to 9 pm]</i></span>
+                        </div>
+                    </div>
+
+                    <a href="/events" class="pmw-fest-ticket-button pmw-fest-early-bird-button">
+                        <span>Get Tickets</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- General Admission Ticket -->
+                <div class="pmw-fest-ticket-card pmw-fest-general-card">
+                    <div class="pmw-fest-ticket-badge pmw-fest-popular-badge">
+                        <span class="pmw-fest-ticket-badge-text">Most Popular</span>
+                        <div class="pmw-fest-ticket-badge-accent"></div>
+                    </div>
+
+                    <div class="pmw-fest-ticket-header">
+                        <div class="pmw-fest-ticket-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="pmw-fest-ticket-name">General Admission</h3>
+                    </div>
+
+                    <div class="pmw-fest-ticket-price-section">
+                        <span class="pmw-fest-ticket-currency">CAD</span>
+                        <span class="pmw-fest-ticket-price">111.99</span>
+                    </div>
+
+                    <div class="pmw-fest-ticket-period">
+                        <p>Starts Sept 16th & Ends Oct 9th</p>
+                    </div>
+
+                    <div class="pmw-fest-ticket-features">
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-music"></i>
+                            <span>Epic World-Class Live DJ sets</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-video"></i>
+                            <span>*Complimentary 360 Video Booth</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gem"></i>
+                            <span>*Complimentary Pearl Necklace</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-paintbrush"></i>
+                            <span>*Complimentary Water-resistant Body Art Work</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gift"></i>
+                            <span>*Live Giveaways, Groove Activations & more!</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Live Fashion Show</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>*Feel The Grooves Movement & Mind Health Hour <br><i style='font-size: 15px; color: #ccc !important; opacity: 0.8;'>[8 to 9 pm]</i></span>
+                        </div>
+                    </div>
+
+                    <a href="/events" class="pmw-fest-ticket-button pmw-fest-general-button">
+                        <span>Get Tickets</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Late Tickets -->
+                <div class="pmw-fest-ticket-card pmw-fest-late-card">
+                    <div class="pmw-fest-ticket-badge pmw-fest-late-badge">
+                        <span class="pmw-fest-ticket-badge-text">Last Chance</span>
+                        <div class="pmw-fest-ticket-badge-accent"></div>
+                    </div>
+
+                    <div class="pmw-fest-ticket-header">
+                        <div class="pmw-fest-ticket-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="pmw-fest-ticket-name">Late Tickets</h3>
+                    </div>
+
+                    <div class="pmw-fest-ticket-price-section">
+                        <span class="pmw-fest-ticket-currency">CAD</span>
+                        <span class="pmw-fest-ticket-price">129.99</span>
+                    </div>
+
+                    <div class="pmw-fest-ticket-period">
+                        <p>Starts Oct 9th to event start</p>
+                    </div>
+
+                    <div class="pmw-fest-ticket-features">
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-music"></i>
+                            <span>Epic World-Class Live DJ sets</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-video"></i>
+                            <span>*Complimentary 360 Video Booth</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gem"></i>
+                            <span>*Complimentary Pearl Necklace</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fa-solid fa-paintbrush"></i>
+                            <span>*Complimentary Water-resistant Body Art Work</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-gift"></i>
+                            <span>*Live Giveaways, Groove Activations & more!</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Live Fashion Show</span>
+                        </div>
+                        <div class="pmw-fest-ticket-feature">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>*Feel The Grooves Movement & Mind Health Hour <br><i style='font-size: 15px; color: #ccc !important; opacity: 0.8;'>[8 to 9 pm]</i></span>
+                        </div>
+                    </div>
+
+                    <a href="/events" class="pmw-fest-ticket-button pmw-fest-late-button">
+                        <span>Get Tickets</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PMW FEST 1.0 RECAP VIDEO SECTION -->
+    <section class="pmw-fest-video-recap-main-container">
+        <!-- Caribbean Wave Separator -->
+        <div class="pmw-fest-video-wave-separator">
+            <svg class="pmw-fest-video-wave-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+                <path d="M0,100 Q200,50 400,100 T800,100 Q1000,150 1200,100 L1200,200 L0,200 Z" fill="#ff6b35"/>
+                <path d="M0,120 Q300,70 600,120 T1200,120 L1200,200 L0,200 Z" fill="#ffa500"/>
+            </svg>
+        </div>
+
+        <div class="pmw-fest-video-content-wrapper">
+            <!-- Section Header -->
+            <div class="pmw-fest-video-header-section">
+                <h2 class="pmw-fest-video-section-title">PMW Fest 1.0 Recap</h2>
+                <p class="pmw-fest-video-section-subtitle">Relive the magic from our inaugural festival</p>
+                <div class="pmw-fest-video-title-decoration">
+                    <svg viewBox="0 0 400 30">
+                        <path d="M0,15 Q100,5 200,15 T400,15" stroke="#ffffff" stroke-width="3" fill="none"/>
+                        <path d="M0,20 Q100,25 200,20 T400,20" stroke="#cccccc" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Video Container -->
+            <div class="pmw-fest-video-container">
+                <div class="pmw-fest-video-wrapper">
+                    <iframe 
+                        class="pmw-fest-video-iframe"
+                        src="https://www.youtube.com/embed/V2vq8jnrxZk?si=PihiU2ocrmcO9HAk" 
+                        title="Pour Me Water (PMW) Festival: Canada's Largest Afro x Caribbean Indoor Beach Music & Arts Festival"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+
+                    <!-- Video Overlay Effects -->
+                    <div class="pmw-fest-video-overlay-effects">
+
+                        <div class="pmw-fest-video-glow-effect"></div>
+                    </div>
+                </div>
+
+                <!-- Video Description -->
+                <div class="pmw-fest-video-description">
+                    <h3 class="pmw-fest-video-description-title">Experience the Energy</h3>
+                    <p class="pmw-fest-video-description-text">
+                        Watch highlights from PMW Fest 1.0 featuring incredible performances, 
+                        amazing vibes, and unforgettable moments at Canada's premier indoor beach festival.
+                    </p>
+
+                    <div class="pmw-fest-video-stats">
+                        <div class="pmw-fest-video-stat">
+                            <i class="fas fa-users"></i>
+                            <span>Active Attendees</span>
+                        </div>
+                        <div class="pmw-fest-video-stat">
+                            <i class="fas fa-music"></i>
+                            <span>Epic Performances</span>
+                        </div>
+                        <div class="pmw-fest-video-stat">
+                            <i class="fas fa-heart"></i>
+                            <span>Unforgettable Vibes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="pmw-fest-footer-main-container">
+        <!-- Water Wave Transition -->
+        <div class="pmw-fest-footer-wave-transition">
+            <svg class="pmw-fest-footer-wave-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+                <path d="M0,80 Q200,40 400,80 T800,80 Q1000,120 1200,80 L1200,200 L0,200 Z" fill="#1a1a1a"/>
+            </svg>
+        </div>
+
+        <div class="pmw-fest-footer-content-wrapper">
+            <!-- Main Footer Content -->
+            <div class="pmw-fest-footer-main-content">
+                <!-- Logo Section -->
+                <div class="pmw-fest-footer-logo-section">
+                    <div class="pmw-fest-footer-logo">
+                        <span class="pmw-fest-footer-logo-text">PMW FEST</span>
+                    </div>
+                    <p class="pmw-fest-footer-tagline">Canada's Premier Indoor Beach Festival</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="pmw-fest-footer-links-section">
+                    <h4 class="pmw-fest-footer-section-title">Quick Links</h4>
+                    <ul class="pmw-fest-footer-links-list">
+                        <li><a href="/" class="pmw-fest-footer-link">Home</a></li>
+                        <li><a href="/events" class="pmw-fest-footer-link">Events</a></li>
+                        <li><a href="/faq" class="pmw-fest-footer-link">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="pmw-fest-footer-contact-section">
+                    <h4 class="pmw-fest-footer-section-title">Contact</h4>
+                    <div class="pmw-fest-footer-contact-info">
+                        <div class="pmw-fest-footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>pmwfest@gmail.com</span>
+                        </div>
+                        <div class="pmw-fest-footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Edmonton, Alberta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="pmw-fest-footer-social-section">
+                    <h4 class="pmw-fest-footer-section-title">Follow Us</h4>
+                    <div class="pmw-fest-footer-social-links">
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-instagram-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-facebook-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="pmw-fest-footer-social-link pmw-fest-youtube-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pmw-fest-footer-bottom-bar">
+                <div class="pmw-fest-footer-bottom-content">
+                    <p class="pmw-fest-footer-copyright">© 2025 Pour Me Water Fest. All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+    <script src="script.js"></script>
+    <script src="/crossFile.js"></script>
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,fr',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</html>
